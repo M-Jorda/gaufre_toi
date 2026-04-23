@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gaufre Toi !! — Stand de Gaufres Artisanales pour vos Événements | Landes &amp; Pays Basque</title>
+  <meta name="description" content="Animez vos événements avec notre stand de gaufres artisanales. Mariages, festivals, entreprises, anniversaires. Toppings 100% maison et locaux. Landes et Pays Basque, autour de Ondres.">
+  <meta name="keywords" content="stand gaufres événement, gaufres artisanales ondres, animation gaufres mariage, gaufres landes pays basque, food truck gaufres, stand gaufres festival, animation événement gourmand">
+  <meta property="og:title" content="Gaufre Toi !! — Stand de Gaufres Artisanales pour vos Événements">
+  <meta property="og:description" content="Mariages, festivals, anniversaires, séminaires… Gaufre Toi anime vos événements avec des gaufres artisanales et des toppings 100% maison. Landes &amp; Pays Basque.">
+  <meta property="og:image" content="assets/images/logo.jpeg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <link rel="canonical" href="/">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka+One&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>emailjs.init({ publicKey: 'D6OzVpWfod36GNurJ' });</script>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" role="navigation" aria-label="Navigation principale">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Accueil Gaufre Toi">
+        <img src="assets/images/favicon.png" alt="Gaufre Toi !! — Gaufres artisanales" width="52" height="52">
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#carte">Nos gaufres</a></li>
+        <li><a href="#evenements">Événements</a></li>
+        <li><a href="#philosophie">Notre âme</a></li>
+        <li><a href="#zone">Zone</a></li>
+        <li><a href="#contact" class="nav-cta">Nous contacter</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" aria-label="Présentation">
+    <div class="hero-pattern" aria-hidden="true"></div>
+    <div class="hero-blobs" aria-hidden="true">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img src="assets/images/logo.jpeg" alt="Gaufre Toi !!" class="hero-logo">
+      </div>
+      <h1 class="hero-title">Vos événements méritent<br>des vraies gaufres</h1>
+      <p class="hero-sub">Stand artisanal &bull; Landes &amp; Pays Basque</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn btn-primary">Réserver le stand</a>
+        <a href="#carte" class="btn btn-outline">Voir la carte</a>
+      </div>
+    </div>
+    <a href="#carte" class="hero-scroll" aria-label="Défiler vers le bas">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
+    </a>
+  </section>
+
+  <!-- ===== LA CARTE ===== -->
+  <section id="carte" aria-labelledby="carte-title">
+    <div class="container">
+      <span class="section-label reveal">La Carte</span>
+      <h2 class="section-title chalk reveal" id="carte-title">Simple. Gourmand. Maison.</h2>
+
+      <div class="menu-card reveal">
+        <div class="menu-base-block">
+          <div class="menu-row">
+            <span class="menu-name">Gaufre</span>
+            <span class="menu-dots" aria-hidden="true"></span>
+            <span class="menu-price">3 €</span>
+          </div>
+          <p class="menu-nature">Nature <strong class="menu-or">ou</strong> Sucre</p>
+        </div>
+
+        <div class="menu-plus" aria-hidden="true">+</div>
+
+        <div class="menu-toppings-block">
+          <div class="menu-row">
+            <span class="menu-name">Topping au choix</span>
+            <span class="menu-dots" aria-hidden="true"></span>
+            <span class="menu-price">1 €</span>
+          </div>
+          <ul class="toppings-list" role="list">
+            <li><span class="topping-icon" aria-hidden="true">🍮</span><span class="topping-label">Caramel beurre salé</span><em>maison</em></li>
+            <li><span class="topping-icon" aria-hidden="true">🍫</span><span class="topping-label">Sauce chocolat noir bio</span><em>maison</em></li>
+            <li><span class="topping-icon" aria-hidden="true">🫙</span><span class="topping-label">Basquella</span><em>Pays-Basque</em></li>
+            <li><span class="topping-icon" aria-hidden="true">🍒</span><span class="topping-label">Confiture de cerise noire</span><em>Pays-Basque</em></li>
+            <li><span class="topping-icon" aria-hidden="true">🍯</span><span class="topping-label">Miel de chez Sophie</span><em>So-Miel, St-Martin-de-Seignanx</em></li>
+          </ul>
+        </div>
+
+        <div class="menu-toppings-block" style="border-top: 1px solid rgba(255,243,236,0.1); padding-top: 1.5rem; margin-top: 0.5rem;">
+          <div class="menu-row">
+            <span class="menu-name">Petit-plus</span>
+            <span class="menu-dots" aria-hidden="true"></span>
+            <span class="menu-price">0,50 €</span>
+          </div>
+          <ul class="toppings-list" role="list">
+            <li><span class="topping-icon" aria-hidden="true">✨</span><span class="topping-label">Éclats de Pralins</span></li>
+            <li><span class="topping-icon" aria-hidden="true">🌾</span><span class="topping-label">Amandes effilées</span></li>
+            <li><span class="topping-icon" aria-hidden="true">🌰</span><span class="topping-label">Noisettes grillées</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-badge">🌿 100 % maison &amp; sourcé localement</div>
+      </div>
+
+      <a href="assets/docs/menu.pdf" class="btn btn-chalk reveal" target="_blank" rel="noopener noreferrer">
+        Télécharger la carte PDF ↓
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== ÉVÉNEMENTS ===== -->
+  <section id="evenements" class="section-light" aria-labelledby="events-title">
+    <div class="container">
+      <span class="section-label reveal">On vient chez vous</span>
+      <h2 class="section-title reveal" id="events-title">Pour quel événement ?</h2>
+      <p class="section-sub reveal">Vous avez un projet&nbsp;? On apporte le stand, la bonne humeur et les gaufres.</p>
+      <div class="events-grid">
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">💍</div>
+          <h3>Mariages &amp;<br>Réceptions</h3>
+          <p>Offrez un corner gourmand inoubliable à vos invités</p>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">🏢</div>
+          <h3>Événements<br>d'entreprise</h3>
+          <p>Séminaires, teambuilding, inaugurations, soirées</p>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">🎉</div>
+          <h3>Anniversaires &amp;<br>Fêtes privées</h3>
+          <p>Une animation délicieuse pour tous les âges</p>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">🎸</div>
+          <h3>Festivals &amp;<br>Concerts</h3>
+          <p>Le stand street food qui fait la queue</p>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">⛄</div>
+          <h3>Marchés de Noël<br>&amp; Artisanaux</h3>
+          <p>L'odeur de gaufres chaudes qui attire de loin</p>
+        </article>
+        <article class="event-card reveal">
+          <div class="event-icon" aria-hidden="true">⚽</div>
+          <h3>Tournois sportifs<br>&amp; Associatifs</h3>
+          <p>Le kiosque qui rassemble et régale tout le monde</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PHILOSOPHIE ===== -->
+  <section id="philosophie" class="section-orange" aria-labelledby="philo-title">
+    <div class="container">
+      <span class="section-label light reveal">Notre âme</span>
+      <h2 class="section-title light reveal" id="philo-title">Fait avec les mains.<br>Sourcé avec le cœur.</h2>
+      <div class="pillars">
+        <div class="pillar reveal">
+          <div class="pillar-number" aria-hidden="true">01</div>
+          <h3>Artisanal</h3>
+          <p>Nos gaufres sont préparées sur place, à la commande. Pas de congélateur, pas de compromis.</p>
+        </div>
+        <div class="pillar reveal">
+          <div class="pillar-number" aria-hidden="true">02</div>
+          <h3>Local</h3>
+          <p>Basquella du Pays Basque, miel des Landes, cerises du coin. On travaille avec ce que la région a de meilleur.</p>
+        </div>
+        <div class="pillar reveal">
+          <div class="pillar-number" aria-hidden="true">03</div>
+          <h3>Street Food</h3>
+          <p>Un stand mobile, une ambiance chaleureuse, une gaufre en main. C'est ça, le bonheur.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZONE D'INTERVENTION ===== -->
+  <section id="zone" class="section-pale" aria-labelledby="zone-title">
+    <div class="container">
+      <span class="section-label reveal">Où on intervient</span>
+      <h2 class="section-title reveal" id="zone-title">Landes &amp; Pays Basque</h2>
+      <p class="section-sub reveal">Nous intervenons dans tout le département des Landes&nbsp;(40) et le Pays Basque&nbsp;(64), avec <strong>Ondres</strong> comme point d'ancrage.</p>
+      <div class="zone-layout reveal">
+        <div class="zone-card">
+          <div class="zone-dept">64</div>
+          <h3>Pays Basque</h3>
+          <p>Biarritz, Anglet,<br>Saint-Jean-de-Luz,<br>Hendaye, Cambo…</p>
+        </div>
+        <div class="zone-hub" aria-label="Base d'opérations : Ondres">
+          <div class="zone-hub-inner">
+            <span class="zone-pin" aria-hidden="true">📍</span>
+            <strong>Ondres</strong>
+            <small>Base d'opérations</small>
+          </div>
+          <div class="zone-lines" aria-hidden="true">
+            <div class="zone-line zone-line-left"></div>
+            <div class="zone-line zone-line-right"></div>
+          </div>
+        </div>
+        <div class="zone-card">
+          <div class="zone-dept">40</div>
+          <h3>Landes</h3>
+          <p>Mont-de-Marsan, Dax,<br>Hossegor, Capbreton,<br>Soustons…</p>
+        </div>
+      </div>
+      <p class="zone-note reveal">Un événement en dehors de cette zone&nbsp;? <a href="#contact">Contactez-nous</a>, on étudiera la demande !</p>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / RÉSERVER ===== -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <span class="section-label reveal">Contact</span>
+      <h2 class="section-title chalk reveal" id="contact-title">Réservez votre stand</h2>
+      <div class="contact-wrap">
+
+        <div class="contact-info reveal">
+          <h3>On vous répond vite</h3>
+          <p>Parlez-nous de votre projet : date, lieu, nombre de personnes. On reviendra vers vous avec une proposition personnalisée.</p>
+          <address class="contact-links">
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📞</span>
+              <!-- Phone decoded from JS — anti-scraper -->
+              <a id="contact-phone" href="#" class="contact-detail" aria-label="Téléphone">Chargement…</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">✉️</span>
+              <!-- Email decoded from JS — anti-scraper -->
+              <a id="contact-email" href="#" class="contact-detail" aria-label="Email">Chargement…</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">📸</span>
+              <a href="https://www.instagram.com/gaufretoi40/" target="_blank" rel="noopener noreferrer" class="contact-detail contact-insta">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                @gaufretoi40
+              </a>
+            </div>
+          </address>
+        </div>
+
+        <!-- FORMULAIRE DE CONTACT -->
+        <!-- NOTE: Pour activer l'envoi réel, remplacez action="#" par votre URL Formspree -->
+        <!-- ex: action="https://formspree.io/f/VOTRE_ID" method="POST" -->
+        <form class="contact-form reveal" id="contactForm" novalidate>
+
+          <!-- HONEYPOT — piège pour bots, invisible pour humains -->
+          <div class="hp-trap" aria-hidden="true">
+            <label for="hp-website">Laisser vide</label>
+            <input type="text" id="hp-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-nom">Nom <abbr title="requis">*</abbr></label>
+              <input type="text" id="f-nom" name="nom" required placeholder="Votre nom" autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="f-email">Email <abbr title="requis">*</abbr></label>
+              <input type="email" id="f-email" name="email" required placeholder="votre@email.com" autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-tel">Téléphone</label>
+              <input type="tel" id="f-tel" name="tel" placeholder="+33 6 …" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="f-type">Type d'événement <abbr title="requis">*</abbr></label>
+              <select id="f-type" name="type" required>
+                <option value="">— Choisir —</option>
+                <option value="mariage">Mariage / Réception</option>
+                <option value="entreprise">Événement d'entreprise</option>
+                <option value="anniversaire">Anniversaire / Fête privée</option>
+                <option value="festival">Festival / Concert</option>
+                <option value="noel">Marché de Noël / Artisanal</option>
+                <option value="sport">Tournoi sportif / Associatif</option>
+                <option value="autre">Autre</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="f-date">Date de l'événement</label>
+              <input type="date" id="f-date" name="date">
+            </div>
+            <div class="form-group">
+              <label for="f-nb">Nombre de personnes estimé</label>
+              <input type="number" id="f-nb" name="nb" min="10" max="5000" placeholder="ex : 150">
+            </div>
+          </div>
+
+          <div class="form-group form-group-full">
+            <label for="f-msg">Votre projet <abbr title="requis">*</abbr></label>
+            <textarea id="f-msg" name="msg" required placeholder="Lieu, ambiance, vos attentes… plus c'est précis, mieux on peut vous répondre !" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Envoyer la demande ✦
+          </button>
+
+          <div id="form-success" class="form-success" hidden role="status" aria-live="polite">
+            <span aria-hidden="true">🧇</span>
+            <strong>Demande envoyée !</strong>
+            <p>On revient vers vous très vite. À bientôt !</p>
+          </div>
+          <div id="form-error" class="form-error" hidden role="alert" aria-live="assertive">
+            <p>Merci de remplir les champs obligatoires (*).</p>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/images/logo.jpeg" alt="Gaufre Toi !!" width="72" height="72">
+          <p>Gaufres artisanales • Street Food<br>Landes &amp; Pays Basque</p>
+        </div>
+        <nav class="footer-nav" aria-label="Liens rapides">
+          <a href="#carte">Nos gaufres</a>
+          <a href="#evenements">Événements</a>
+          <a href="#philosophie">Notre âme</a>
+          <a href="#zone">Zone d'intervention</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/gaufretoi40/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram Gaufre Toi">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @gaufretoi40
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Gaufre Toi !! — Tous droits réservés</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
